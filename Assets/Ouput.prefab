@@ -291,7 +291,7 @@ MonoBehaviour:
   lineWidth: 0.1
   lineColor: {r: 1, g: 1, b: 1, a: 1}
   audioSource: {fileID: 7971371567145482080}
-  audioSampleCount: 512
+  audioSampleCount: 128
   audioScale: 3.05
   targetMesh: {fileID: 126022614454850824}
   lineExtraMaterial: {fileID: 0}
@@ -681,7 +681,7 @@ MonoBehaviour:
   m_Colliders:
   - {fileID: 1423474996843857228}
   m_InteractionLayers:
-    m_Bits: 192
+    m_Bits: 193
   m_DistanceCalculationMode: 1
   m_SelectMode: 1
   m_FocusMode: 1
@@ -1105,7 +1105,7 @@ PrefabInstance:
     - target: {fileID: 7396278978564332023, guid: 6b12f432fa58c224baf0d659706362be, type: 3}
       propertyPath: m_Renderer
       value: 
-      objectReference: {fileID: 7768717643770091687}
+      objectReference: {fileID: 8114968644457891753}
     - target: {fileID: 8634317094661461186, guid: 6b12f432fa58c224baf0d659706362be, type: 3}
       propertyPath: m_InteractableSource
       value: 
@@ -1246,6 +1246,11 @@ PrefabInstance:
 --- !u!4 &6695772890508847092 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7628965149710255952, guid: 90df851c3b95baa4fa17b31563edba13, type: 3}
+  m_PrefabInstance: {fileID: 3833599666606891172}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &8114968644457891753 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 5020816946651752205, guid: 90df851c3b95baa4fa17b31563edba13, type: 3}
   m_PrefabInstance: {fileID: 3833599666606891172}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &5923068884573620193

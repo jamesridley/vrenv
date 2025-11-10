@@ -358,7 +358,7 @@ MonoBehaviour:
   m_Colliders:
   - {fileID: 1423474996843857228}
   m_InteractionLayers:
-    m_Bits: 192
+    m_Bits: 193
   m_DistanceCalculationMode: 1
   m_SelectMode: 1
   m_FocusMode: 1
@@ -430,7 +430,7 @@ MonoBehaviour:
   m_AngularVelocityDamping: 1
   m_AngularVelocityScale: 1
   m_TrackPosition: 1
-  m_SmoothPosition: 0
+  m_SmoothPosition: 1
   m_SmoothPositionAmount: 8
   m_TightenPosition: 0.1
   m_TrackRotation: 1
@@ -958,7 +958,7 @@ PrefabInstance:
     - target: {fileID: 7396278978564332023, guid: 6b12f432fa58c224baf0d659706362be, type: 3}
       propertyPath: m_Renderer
       value: 
-      objectReference: {fileID: 7768717643770091687}
+      objectReference: {fileID: 6900340137644016811}
     - target: {fileID: 8634317094661461186, guid: 6b12f432fa58c224baf0d659706362be, type: 3}
       propertyPath: m_InteractableSource
       value: 
@@ -1034,6 +1034,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 90df851c3b95baa4fa17b31563edba13, type: 3}
+--- !u!23 &6900340137644016811 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 5020816946651752205, guid: 90df851c3b95baa4fa17b31563edba13, type: 3}
+  m_PrefabInstance: {fileID: 1904856216536097702}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8336426521640346870 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7628965149710255952, guid: 90df851c3b95baa4fa17b31563edba13, type: 3}
@@ -1621,15 +1626,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2379110789809386591, guid: 93c77190aef471e44952a320b9dcbae1, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.49999997
+      value: 0.9994386
       objectReference: {fileID: 0}
     - target: {fileID: 2379110789809386591, guid: 93c77190aef471e44952a320b9dcbae1, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.86602545
+      value: 0.033503994
       objectReference: {fileID: 0}
     - target: {fileID: 2505146016263716561, guid: 93c77190aef471e44952a320b9dcbae1, type: 3}
       propertyPath: m_Value
-      value: 0
+      value: 0.516
       objectReference: {fileID: 0}
     - target: {fileID: 2505146016263716561, guid: 93c77190aef471e44952a320b9dcbae1, type: 3}
       propertyPath: m_OnValueChange.m_PersistentCalls.m_Calls.Array.size
